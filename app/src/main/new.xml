@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent"
+    android:layout_height="match_parent" android:background="#F0FAF4"
+    android:orientation="vertical">
+
+    <!-- Header Toolbar -->
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:background="#D6F0E3" android:padding="16dp">
+
+        <ImageButton android:id="@+id/btnBack" android:layout_width="40dp"
+            android:layout_height="40dp" android:layout_centerVertical="true"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@android:drawable/ic_menu_revert" app:tint="#1A4D31" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_centerInParent="true" android:text="Tambah Catatan"
+            android:textColor="#1A4D31" android:textSize="18sp" android:textStyle="bold" />
+
+        <!-- Hidden clock for internal use as requested by Activity -->
+        <TextView android:id="@+id/tvWaktu" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:visibility="gone" />
+    </RelativeLayout>
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="20dp">
+
+            <!-- Card Form -->
+            <androidx.cardview.widget.CardView android:layout_width="match_parent"
+                android:layout_height="wrap_content" app:cardCornerRadius="16dp"
+                app:cardElevation="0dp">
+
+                <LinearLayout android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:orientation="vertical"
+                    android:padding="20dp">
+
+                    <TextView android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="@string/label_nama"
+                        android:textColor="#7AAA8A" android:textSize="12sp"
+                        android:textStyle="bold" />
+
+                    <EditText android:id="@+id/etJenis" android:layout_width="match_parent"
+                        android:layout_height="wrap_content" android:hint="@string/hint_nama"
+                        android:inputType="textCapSentences" android:minHeight="48dp" />
+
+                    <View android:layout_width="match_parent" android:layout_height="16dp" />
+
+                    <TextView android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="@string/label_jumlah"
+                        android:textColor="#7AAA8A" android:textSize="12sp"
+                        android:textStyle="bold" />
+
+                    <EditText android:id="@+id/etJumlah" android:layout_width="match_parent"
+                        android:layout_height="wrap_content" android:hint="@string/hint_jumlah"
+                        android:inputType="number" android:minHeight="48dp" />
+
+                    <View android:layout_width="match_parent" android:layout_height="16dp" />
+
+                    <TextView android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="@string/label_waktu"
+                        android:textColor="#7AAA8A" android:textSize="12sp"
+                        android:textStyle="bold" />
+
+                    <TextView android:id="@+id/tvWaktuForm" android:layout_width="match_parent"
+                        android:layout_height="wrap_content" android:paddingVertical="12dp"
+                        android:text="00:00" android:textColor="#1A4D31" android:textSize="16sp" />
+
+                    <View android:layout_width="match_parent" android:layout_height="16dp" />
+
+                    <TextView android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="@string/label_catatan"
+                        android:textColor="#7AAA8A" android:textSize="12sp"
+                        android:textStyle="bold" />
+
+                    <EditText android:id="@+id/etCatatan" android:layout_width="match_parent"
+                        android:layout_height="wrap_content" android:hint="@string/hint_catatan"
+                        android:inputType="textMultiLine" android:minHeight="48dp" />
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <Button android:id="@+id/btnSimpan" android:layout_width="match_parent"
+                android:layout_height="56dp" android:layout_marginTop="24dp"
+                android:backgroundTint="#2D8C5E" android:text="@string/btn_simpan"
+                android:textColor="#FFFFFF" app:cornerRadius="12dp" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

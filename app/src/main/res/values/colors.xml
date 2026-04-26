@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="green_primary">#5AB04E</color>
+    <color name="green_dark">#2D6A27</color>
+    <color name="green_medium">#4A8C44</color>
+    <color name="green_light">#C5E0C3</color>
+    <color name="green_bg">#F4FAF4</color>
+    <color name="green_header">#A8D5A2</color>
+    <color name="green_chip_bg">#E0F5E0</color>
+    <color name="white">#FFFFFF</color>
+    <color name="gray_hint">#9E9E9E</color>
+    <color name="colorPrimary">#5AB04E</color>
+    <color name="colorPrimaryDark">#3A7A35</color>
+    <color name="colorPrimaryVariant">#3A7A35</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorSecondary">#A8D5A2</color>
+    <color name="colorSecondaryVariant">#7DC077</color>
+    <color name="colorOnSecondary">#FFFFFF</color>
+    <color name="colorAccent">#5AB04E</color>
+    <color name="bg_screen">#F4FAF4</color>
+    <color name="colorBackground">#F4FAF4</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorOnBackground">#2D6A27</color>
+    <color name="colorOnSurface">#2D6A27</color>
+    <color name="colorError">#B00020</color>
+    <color name="colorOnError">#FFFFFF</color>
+</resources>
